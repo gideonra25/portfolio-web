@@ -1,6 +1,1897 @@
 [
     {
         "id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0",
+        "title": "obscura. Web",
+        "listed": true,
+        "slug": "https://github.com/gideonra25/bw-app",
+        "type": "College Project",
+        "videoWebm": "/port10.webm",
+        "videoMP4": "https://api.marchantweb.com/videos/the-engine.mp4",
+        "cover": "/port10.png",
+        "client": "The Engine @ MIT",
+        "clientLogo": null,
+        "partner": "Sosolimited",
+        "completed": 2022,
+        "stack": [
+            {
+                "id": "923a339b-6c21-4777-a18d-99d6525c8840",
+                "name": "Next",
+                "color": "purple"
+            },
+            {
+                "id": "b94ee58d-29fb-45fb-b3a1-a8e26ea1e03e",
+                "name": "Tailwind",
+                "color": "yellow"
+            },
+            {
+                "id": "234c225e-1687-43e9-8e30-3a362057d5c4",
+                "name": "Dribbble",
+                "color": "red"
+            }
+        ],
+        "role": "Creative Developer",
+        "lead": "uShapp shoescare is a website that was built to accommodate all information originating from the shoe washing service business.",
+        "awards": null,
+        "pageContent": [
+            {
+                "object": "block",
+                "id": "bcea01d8-4d30-43db-82e6-7b6fda1c34b6",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-01-05T17:47:00.000Z",
+                "last_edited_time": "2023-02-13T04:20:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "The Engine, a Cambridge-based venture fund, was looking for a creative way to showcase the companies and founders that work at their new headquarters, as well as the problems they are solving. They tasked Sosolimited ",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "The Engine, a Cambridge-based venture fund, was looking for a creative way to showcase the companies and founders that work at their new headquarters, as well as the problems they are solving. They tasked Sosolimited ",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "(with me as the lead creative developer)",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": true,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "(with me as the lead creative developer)",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": " to create a content-driven digitally-rendered artwork that would position The Engine and Tough Tech beyond the walls of the new headquarters, and express the transformative significance of the problems being tackled by the founders and their companies.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": " to create a content-driven digitally-rendered artwork that would position The Engine and Tough Tech beyond the walls of the new headquarters, and express the transformative significance of the problems being tackled by the founders and their companies.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "0b6a7522-f3e0-4ba1-a9a4-f8d59292d96a",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-07T21:53:00.000Z",
+                "last_edited_time": "2023-02-13T17:33:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "image",
+                "image": {
+                    "caption": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "No pixels were harmed in the fixing of this screen.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "No pixels were harmed in the fixing of this screen.",
+                            "href": null
+                        }
+                    ],
+                    "type": "file",
+                    "file": {
+                        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/ba27abef-4bbc-4834-b02a-65197fa7427a/9b6f2e80-206c-4108-a956-767db5386ea4/Screen.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45HZZMZUHI%2F20231208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20231208T160657Z&X-Amz-Expires=3600&X-Amz-Signature=5e90f043e4ea1671ef860292eaa598ceda4a42dbe497af54b25d4f270f951b03&X-Amz-SignedHeaders=host&x-id=GetObject",
+                        "expiry_time": "2023-12-08T17:06:57.302Z"
+                    }
+                }
+            },
+            {
+                "object": "block",
+                "id": "fabbe13c-4e90-477b-b08d-ca91ed7c8d7d",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-07T21:49:00.000Z",
+                "last_edited_time": "2023-02-13T04:23:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "The artwork was designed to be displayed on a large screen measuring 22' high and 11' wide, in the lobby of their new space, with a 4K resolution.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": true,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "The artwork was designed to be displayed on a large screen measuring 22' high and 11' wide, in the lobby of their new space, with a 4K resolution.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "b27de678-19f5-426d-b0a8-84196e1e25bc",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-13T04:10:00.000Z",
+                "last_edited_time": "2023-02-13T04:22:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "Our challenge was to create an application that highlighted The Engine’s brand and design principles while accepting various types of data input and edge cases, so that the artwork could best represent all of the activities at The Engine. ",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "Our challenge was to create an application that highlighted The Engine’s brand and design principles while accepting various types of data input and edge cases, so that the artwork could best represent all of the activities at The Engine. ",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "d230b7ed-329e-4764-a3ff-be78b2fde96a",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-11T03:08:00.000Z",
+                "last_edited_time": "2023-02-13T04:27:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "The application was built using VueJS, with a custom pipeline for rendering ",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "The application was built using VueJS, with a custom pipeline for rendering ",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "“axis”",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": true,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "“axis”",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": " of data to the screen. With a target minimum of 60fps @ 4K running in a Chromium-based browser, every graphical element on-screen was scrutinized. Novel methods were developed for attaching HTML5 canvas rendering to Vue’s reactivity system, so that frames would only be drawn when the content needed to animate. We also employed a “LOD” ",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": " of data to the screen. With a target minimum of 60fps @ 4K running in a Chromium-based browser, every graphical element on-screen was scrutinized. Novel methods were developed for attaching HTML5 canvas rendering to Vue’s reactivity system, so that frames would only be drawn when the content needed to animate. We also employed a “LOD” ",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "(level-of-detail)",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": true,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "(level-of-detail)",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": " approach to animation complexity - so that elements had higher resolution when static, and lower resolution when moving.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": " approach to animation complexity - so that elements had higher resolution when static, and lower resolution when moving.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "f3cb6a2a-9b2f-434c-ac5c-eb3c5c1849cb",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-11T03:12:00.000Z",
+                "last_edited_time": "2023-02-11T03:17:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "image",
+                "image": {
+                    "caption": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "A quick visualization of the system architecture, and where the data comes from.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "A quick visualization of the system architecture, and where the data comes from.",
+                            "href": null
+                        }
+                    ],
+                    "type": "file",
+                    "file": {
+                        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/ba27abef-4bbc-4834-b02a-65197fa7427a/0dd1bd0f-f727-464e-a341-dddf972d7640/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45HZZMZUHI%2F20231208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20231208T160657Z&X-Amz-Expires=3600&X-Amz-Signature=a0e730d6ecf0f78e9ff55fac1cd596304690e94e2edf70dc6165fb5d23ff4b80&X-Amz-SignedHeaders=host&x-id=GetObject",
+                        "expiry_time": "2023-12-08T17:06:57.305Z"
+                    }
+                }
+            },
+            {
+                "object": "block",
+                "id": "e7145676-9ef4-4d53-a9f4-1e8ebdd95052",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-11T03:13:00.000Z",
+                "last_edited_time": "2023-02-11T03:17:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "Data for the visualizations came from multiple sources. Core content such as companies, key themes, and statistics were delivered using GraphQL via Contentful. Real-time feeds such as Twitter and website articles were passed through a custom-built data service architecture that provided a layer of standardization and caching, whilst also implementing additional search and filter logic and bypassing CORS restrictions. A Slack bot was built for an internal channel, to monitor latest news articles and surface them on the wall.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "Data for the visualizations came from multiple sources. Core content such as companies, key themes, and statistics were delivered using GraphQL via Contentful. Real-time feeds such as Twitter and website articles were passed through a custom-built data service architecture that provided a layer of standardization and caching, whilst also implementing additional search and filter logic and bypassing CORS restrictions. A Slack bot was built for an internal channel, to monitor latest news articles and surface them on the wall.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "c04130ea-d5ac-4859-aa40-b6c385d5611a",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-14T17:28:00.000Z",
+                "last_edited_time": "2023-02-14T17:28:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "image",
+                "image": {
+                    "caption": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "Problems that companies in The Engine face, and how they plan to solve them.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "Problems that companies in The Engine face, and how they plan to solve them.",
+                            "href": null
+                        }
+                    ],
+                    "type": "file",
+                    "file": {
+                        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/ba27abef-4bbc-4834-b02a-65197fa7427a/42fc96ec-c00a-411a-965c-a0fe52b1d447/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45HZZMZUHI%2F20231208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20231208T160657Z&X-Amz-Expires=3600&X-Amz-Signature=4019784538412182f8b97bf870c8779c2251e89732c5712a664eb86b4e1bfbc5&X-Amz-SignedHeaders=host&x-id=GetObject",
+                        "expiry_time": "2023-12-08T17:06:57.308Z"
+                    }
+                }
+            },
+            {
+                "object": "block",
+                "id": "abf861b0-3b77-4be8-8eb1-544fb6c55ed1",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-07T21:49:00.000Z",
+                "last_edited_time": "2023-02-13T04:18:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "The end product was an innovative and sophisticated content-driven artwork that successfully positioned The Engine and Tough Tech beyond the walls of the new headquarters, and expressed the transformative significance of the problems that founders and their companies are tackling. The application was designed to engage audiences at hosted and public events, the general community, and to investors across the capital stack as well as strategic partners.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "The end product was an innovative and sophisticated content-driven artwork that successfully positioned The Engine and Tough Tech beyond the walls of the new headquarters, and expressed the transformative significance of the problems that founders and their companies are tackling. The application was designed to engage audiences at hosted and public events, the general community, and to investors across the capital stack as well as strategic partners.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "a5a38303-c7a2-46e9-9636-1fa8b24e638d",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-11T03:06:00.000Z",
+                "last_edited_time": "2023-02-11T03:07:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "image",
+                "image": {
+                    "caption": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "A directory view, rotating through the companies in The Engine.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "A directory view, rotating through the companies in The Engine.",
+                            "href": null
+                        }
+                    ],
+                    "type": "file",
+                    "file": {
+                        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/ba27abef-4bbc-4834-b02a-65197fa7427a/3aef8fa3-a7d6-4274-ad0d-5ef10958bc5e/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45HZZMZUHI%2F20231208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20231208T160657Z&X-Amz-Expires=3600&X-Amz-Signature=4c049dbb67add69b2041ce424d3ac49f470f2f396514f8e206881ea2e3015260&X-Amz-SignedHeaders=host&x-id=GetObject",
+                        "expiry_time": "2023-12-08T17:06:57.305Z"
+                    }
+                }
+            },
+            {
+                "object": "block",
+                "id": "46ebe4b3-ced6-4893-b8ee-dbe2cb57520b",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-07T21:49:00.000Z",
+                "last_edited_time": "2023-02-13T04:18:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "The flexibility of the code allowed for faster structural changes, making last-minute tweaks feasible. This project demonstrated Sosolimited's ability to develop advanced, customized solutions in order to achieve the client’s goals, and I was happy to help bring that to life with some creative code.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "The flexibility of the code allowed for faster structural changes, making last-minute tweaks feasible. This project demonstrated Sosolimited's ability to develop advanced, customized solutions in order to achieve the client’s goals, and I was happy to help bring that to life with some creative code.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            }
+        ]
+    },
+    {
+        "id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0",
+        "title": "movae Web",
+        "listed": true,
+        "slug": "https://github.com/gideonra25/movae",
+        "type": "College Project",
+        "videoWebm": "/port11.webm",
+        "videoMP4": "https://api.marchantweb.com/videos/the-engine.mp4",
+        "cover": "/port11.png",
+        "client": "The Engine @ MIT",
+        "clientLogo": null,
+        "partner": "Sosolimited",
+        "completed": 2022,
+        "stack": [
+            {
+                "id": "923a339b-6c21-4777-a18d-99d6525c8840",
+                "name": "Next",
+                "color": "purple"
+            },
+            {
+                "id": "b94ee58d-29fb-45fb-b3a1-a8e26ea1e03e",
+                "name": "Tailwind",
+                "color": "yellow"
+            },
+            {
+                "id": "b94ee58d-29fb-45fb-b3a1-a8e26ea1e03e",
+                "name": "GSAP",
+                "color": "yellow"
+            },
+            {
+                "id": "234c225e-1687-43e9-8e30-3a362057d5c4",
+                "name": "Behance",
+                "color": "red"
+            }
+        ],
+        "role": "Creative Developer",
+        "lead": "uShapp shoescare is a website that was built to accommodate all information originating from the shoe washing service business.",
+        "awards": null,
+        "pageContent": [
+            {
+                "object": "block",
+                "id": "bcea01d8-4d30-43db-82e6-7b6fda1c34b6",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-01-05T17:47:00.000Z",
+                "last_edited_time": "2023-02-13T04:20:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "The Engine, a Cambridge-based venture fund, was looking for a creative way to showcase the companies and founders that work at their new headquarters, as well as the problems they are solving. They tasked Sosolimited ",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "The Engine, a Cambridge-based venture fund, was looking for a creative way to showcase the companies and founders that work at their new headquarters, as well as the problems they are solving. They tasked Sosolimited ",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "(with me as the lead creative developer)",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": true,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "(with me as the lead creative developer)",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": " to create a content-driven digitally-rendered artwork that would position The Engine and Tough Tech beyond the walls of the new headquarters, and express the transformative significance of the problems being tackled by the founders and their companies.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": " to create a content-driven digitally-rendered artwork that would position The Engine and Tough Tech beyond the walls of the new headquarters, and express the transformative significance of the problems being tackled by the founders and their companies.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "0b6a7522-f3e0-4ba1-a9a4-f8d59292d96a",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-07T21:53:00.000Z",
+                "last_edited_time": "2023-02-13T17:33:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "image",
+                "image": {
+                    "caption": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "No pixels were harmed in the fixing of this screen.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "No pixels were harmed in the fixing of this screen.",
+                            "href": null
+                        }
+                    ],
+                    "type": "file",
+                    "file": {
+                        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/ba27abef-4bbc-4834-b02a-65197fa7427a/9b6f2e80-206c-4108-a956-767db5386ea4/Screen.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45HZZMZUHI%2F20231208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20231208T160657Z&X-Amz-Expires=3600&X-Amz-Signature=5e90f043e4ea1671ef860292eaa598ceda4a42dbe497af54b25d4f270f951b03&X-Amz-SignedHeaders=host&x-id=GetObject",
+                        "expiry_time": "2023-12-08T17:06:57.302Z"
+                    }
+                }
+            },
+            {
+                "object": "block",
+                "id": "fabbe13c-4e90-477b-b08d-ca91ed7c8d7d",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-07T21:49:00.000Z",
+                "last_edited_time": "2023-02-13T04:23:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "The artwork was designed to be displayed on a large screen measuring 22' high and 11' wide, in the lobby of their new space, with a 4K resolution.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": true,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "The artwork was designed to be displayed on a large screen measuring 22' high and 11' wide, in the lobby of their new space, with a 4K resolution.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "b27de678-19f5-426d-b0a8-84196e1e25bc",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-13T04:10:00.000Z",
+                "last_edited_time": "2023-02-13T04:22:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "Our challenge was to create an application that highlighted The Engine’s brand and design principles while accepting various types of data input and edge cases, so that the artwork could best represent all of the activities at The Engine. ",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "Our challenge was to create an application that highlighted The Engine’s brand and design principles while accepting various types of data input and edge cases, so that the artwork could best represent all of the activities at The Engine. ",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "d230b7ed-329e-4764-a3ff-be78b2fde96a",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-11T03:08:00.000Z",
+                "last_edited_time": "2023-02-13T04:27:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "The application was built using VueJS, with a custom pipeline for rendering ",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "The application was built using VueJS, with a custom pipeline for rendering ",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "“axis”",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": true,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "“axis”",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": " of data to the screen. With a target minimum of 60fps @ 4K running in a Chromium-based browser, every graphical element on-screen was scrutinized. Novel methods were developed for attaching HTML5 canvas rendering to Vue’s reactivity system, so that frames would only be drawn when the content needed to animate. We also employed a “LOD” ",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": " of data to the screen. With a target minimum of 60fps @ 4K running in a Chromium-based browser, every graphical element on-screen was scrutinized. Novel methods were developed for attaching HTML5 canvas rendering to Vue’s reactivity system, so that frames would only be drawn when the content needed to animate. We also employed a “LOD” ",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "(level-of-detail)",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": true,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "(level-of-detail)",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": " approach to animation complexity - so that elements had higher resolution when static, and lower resolution when moving.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": " approach to animation complexity - so that elements had higher resolution when static, and lower resolution when moving.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "f3cb6a2a-9b2f-434c-ac5c-eb3c5c1849cb",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-11T03:12:00.000Z",
+                "last_edited_time": "2023-02-11T03:17:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "image",
+                "image": {
+                    "caption": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "A quick visualization of the system architecture, and where the data comes from.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "A quick visualization of the system architecture, and where the data comes from.",
+                            "href": null
+                        }
+                    ],
+                    "type": "file",
+                    "file": {
+                        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/ba27abef-4bbc-4834-b02a-65197fa7427a/0dd1bd0f-f727-464e-a341-dddf972d7640/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45HZZMZUHI%2F20231208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20231208T160657Z&X-Amz-Expires=3600&X-Amz-Signature=a0e730d6ecf0f78e9ff55fac1cd596304690e94e2edf70dc6165fb5d23ff4b80&X-Amz-SignedHeaders=host&x-id=GetObject",
+                        "expiry_time": "2023-12-08T17:06:57.305Z"
+                    }
+                }
+            },
+            {
+                "object": "block",
+                "id": "e7145676-9ef4-4d53-a9f4-1e8ebdd95052",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-11T03:13:00.000Z",
+                "last_edited_time": "2023-02-11T03:17:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "Data for the visualizations came from multiple sources. Core content such as companies, key themes, and statistics were delivered using GraphQL via Contentful. Real-time feeds such as Twitter and website articles were passed through a custom-built data service architecture that provided a layer of standardization and caching, whilst also implementing additional search and filter logic and bypassing CORS restrictions. A Slack bot was built for an internal channel, to monitor latest news articles and surface them on the wall.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "Data for the visualizations came from multiple sources. Core content such as companies, key themes, and statistics were delivered using GraphQL via Contentful. Real-time feeds such as Twitter and website articles were passed through a custom-built data service architecture that provided a layer of standardization and caching, whilst also implementing additional search and filter logic and bypassing CORS restrictions. A Slack bot was built for an internal channel, to monitor latest news articles and surface them on the wall.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "c04130ea-d5ac-4859-aa40-b6c385d5611a",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-14T17:28:00.000Z",
+                "last_edited_time": "2023-02-14T17:28:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "image",
+                "image": {
+                    "caption": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "Problems that companies in The Engine face, and how they plan to solve them.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "Problems that companies in The Engine face, and how they plan to solve them.",
+                            "href": null
+                        }
+                    ],
+                    "type": "file",
+                    "file": {
+                        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/ba27abef-4bbc-4834-b02a-65197fa7427a/42fc96ec-c00a-411a-965c-a0fe52b1d447/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45HZZMZUHI%2F20231208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20231208T160657Z&X-Amz-Expires=3600&X-Amz-Signature=4019784538412182f8b97bf870c8779c2251e89732c5712a664eb86b4e1bfbc5&X-Amz-SignedHeaders=host&x-id=GetObject",
+                        "expiry_time": "2023-12-08T17:06:57.308Z"
+                    }
+                }
+            },
+            {
+                "object": "block",
+                "id": "abf861b0-3b77-4be8-8eb1-544fb6c55ed1",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-07T21:49:00.000Z",
+                "last_edited_time": "2023-02-13T04:18:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "The end product was an innovative and sophisticated content-driven artwork that successfully positioned The Engine and Tough Tech beyond the walls of the new headquarters, and expressed the transformative significance of the problems that founders and their companies are tackling. The application was designed to engage audiences at hosted and public events, the general community, and to investors across the capital stack as well as strategic partners.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "The end product was an innovative and sophisticated content-driven artwork that successfully positioned The Engine and Tough Tech beyond the walls of the new headquarters, and expressed the transformative significance of the problems that founders and their companies are tackling. The application was designed to engage audiences at hosted and public events, the general community, and to investors across the capital stack as well as strategic partners.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "a5a38303-c7a2-46e9-9636-1fa8b24e638d",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-11T03:06:00.000Z",
+                "last_edited_time": "2023-02-11T03:07:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "image",
+                "image": {
+                    "caption": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "A directory view, rotating through the companies in The Engine.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "A directory view, rotating through the companies in The Engine.",
+                            "href": null
+                        }
+                    ],
+                    "type": "file",
+                    "file": {
+                        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/ba27abef-4bbc-4834-b02a-65197fa7427a/3aef8fa3-a7d6-4274-ad0d-5ef10958bc5e/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45HZZMZUHI%2F20231208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20231208T160657Z&X-Amz-Expires=3600&X-Amz-Signature=4c049dbb67add69b2041ce424d3ac49f470f2f396514f8e206881ea2e3015260&X-Amz-SignedHeaders=host&x-id=GetObject",
+                        "expiry_time": "2023-12-08T17:06:57.305Z"
+                    }
+                }
+            },
+            {
+                "object": "block",
+                "id": "46ebe4b3-ced6-4893-b8ee-dbe2cb57520b",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-07T21:49:00.000Z",
+                "last_edited_time": "2023-02-13T04:18:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "The flexibility of the code allowed for faster structural changes, making last-minute tweaks feasible. This project demonstrated Sosolimited's ability to develop advanced, customized solutions in order to achieve the client’s goals, and I was happy to help bring that to life with some creative code.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "The flexibility of the code allowed for faster structural changes, making last-minute tweaks feasible. This project demonstrated Sosolimited's ability to develop advanced, customized solutions in order to achieve the client’s goals, and I was happy to help bring that to life with some creative code.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            }
+        ]
+    },
+    {
+        "id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0",
+        "title": "NOP Dashboard Telkomsel Web",
+        "listed": true,
+        "slug": "https://github.com/Veda50/Dashboard-NOP-Telkomsel",
+        "type": "College Project",
+        "videoWebm": "/port12.webm",
+        "videoMP4": "https://api.marchantweb.com/videos/the-engine.mp4",
+        "cover": "/port12.png",
+        "client": "The Engine @ MIT",
+        "clientLogo": null,
+        "partner": "Sosolimited",
+        "completed": 2022,
+        "stack": [
+            {
+                "id": "923a339b-6c21-4777-a18d-99d6525c8840",
+                "name": "Next",
+                "color": "purple"
+            },
+            {
+                "id": "b94ee58d-29fb-45fb-b3a1-a8e26ea1e03e",
+                "name": "Material UI",
+                "color": "yellow"
+            },
+            {
+                "id": "b94ee58d-29fb-45fb-b3a1-a8e26ea1e03e",
+                "name": "Knex",
+                "color": "yellow"
+            },
+            {
+                "id": "234c225e-1687-43e9-8e30-3a362057d5c4",
+                "name": "Nivo",
+                "color": "red"
+            }
+        ],
+        "role": "Creative Developer",
+        "lead": "uShapp shoescare is a website that was built to accommodate all information originating from the shoe washing service business.",
+        "awards": null,
+        "pageContent": [
+            {
+                "object": "block",
+                "id": "bcea01d8-4d30-43db-82e6-7b6fda1c34b6",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-01-05T17:47:00.000Z",
+                "last_edited_time": "2023-02-13T04:20:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "The Engine, a Cambridge-based venture fund, was looking for a creative way to showcase the companies and founders that work at their new headquarters, as well as the problems they are solving. They tasked Sosolimited ",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "The Engine, a Cambridge-based venture fund, was looking for a creative way to showcase the companies and founders that work at their new headquarters, as well as the problems they are solving. They tasked Sosolimited ",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "(with me as the lead creative developer)",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": true,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "(with me as the lead creative developer)",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": " to create a content-driven digitally-rendered artwork that would position The Engine and Tough Tech beyond the walls of the new headquarters, and express the transformative significance of the problems being tackled by the founders and their companies.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": " to create a content-driven digitally-rendered artwork that would position The Engine and Tough Tech beyond the walls of the new headquarters, and express the transformative significance of the problems being tackled by the founders and their companies.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "0b6a7522-f3e0-4ba1-a9a4-f8d59292d96a",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-07T21:53:00.000Z",
+                "last_edited_time": "2023-02-13T17:33:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "image",
+                "image": {
+                    "caption": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "No pixels were harmed in the fixing of this screen.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "No pixels were harmed in the fixing of this screen.",
+                            "href": null
+                        }
+                    ],
+                    "type": "file",
+                    "file": {
+                        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/ba27abef-4bbc-4834-b02a-65197fa7427a/9b6f2e80-206c-4108-a956-767db5386ea4/Screen.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45HZZMZUHI%2F20231208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20231208T160657Z&X-Amz-Expires=3600&X-Amz-Signature=5e90f043e4ea1671ef860292eaa598ceda4a42dbe497af54b25d4f270f951b03&X-Amz-SignedHeaders=host&x-id=GetObject",
+                        "expiry_time": "2023-12-08T17:06:57.302Z"
+                    }
+                }
+            },
+            {
+                "object": "block",
+                "id": "fabbe13c-4e90-477b-b08d-ca91ed7c8d7d",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-07T21:49:00.000Z",
+                "last_edited_time": "2023-02-13T04:23:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "The artwork was designed to be displayed on a large screen measuring 22' high and 11' wide, in the lobby of their new space, with a 4K resolution.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": true,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "The artwork was designed to be displayed on a large screen measuring 22' high and 11' wide, in the lobby of their new space, with a 4K resolution.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "b27de678-19f5-426d-b0a8-84196e1e25bc",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-13T04:10:00.000Z",
+                "last_edited_time": "2023-02-13T04:22:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "Our challenge was to create an application that highlighted The Engine’s brand and design principles while accepting various types of data input and edge cases, so that the artwork could best represent all of the activities at The Engine. ",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "Our challenge was to create an application that highlighted The Engine’s brand and design principles while accepting various types of data input and edge cases, so that the artwork could best represent all of the activities at The Engine. ",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "d230b7ed-329e-4764-a3ff-be78b2fde96a",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-11T03:08:00.000Z",
+                "last_edited_time": "2023-02-13T04:27:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "The application was built using VueJS, with a custom pipeline for rendering ",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "The application was built using VueJS, with a custom pipeline for rendering ",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "“axis”",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": true,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "“axis”",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": " of data to the screen. With a target minimum of 60fps @ 4K running in a Chromium-based browser, every graphical element on-screen was scrutinized. Novel methods were developed for attaching HTML5 canvas rendering to Vue’s reactivity system, so that frames would only be drawn when the content needed to animate. We also employed a “LOD” ",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": " of data to the screen. With a target minimum of 60fps @ 4K running in a Chromium-based browser, every graphical element on-screen was scrutinized. Novel methods were developed for attaching HTML5 canvas rendering to Vue’s reactivity system, so that frames would only be drawn when the content needed to animate. We also employed a “LOD” ",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "(level-of-detail)",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": true,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "(level-of-detail)",
+                            "href": null
+                        },
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": " approach to animation complexity - so that elements had higher resolution when static, and lower resolution when moving.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": " approach to animation complexity - so that elements had higher resolution when static, and lower resolution when moving.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "f3cb6a2a-9b2f-434c-ac5c-eb3c5c1849cb",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-11T03:12:00.000Z",
+                "last_edited_time": "2023-02-11T03:17:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "image",
+                "image": {
+                    "caption": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "A quick visualization of the system architecture, and where the data comes from.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "A quick visualization of the system architecture, and where the data comes from.",
+                            "href": null
+                        }
+                    ],
+                    "type": "file",
+                    "file": {
+                        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/ba27abef-4bbc-4834-b02a-65197fa7427a/0dd1bd0f-f727-464e-a341-dddf972d7640/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45HZZMZUHI%2F20231208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20231208T160657Z&X-Amz-Expires=3600&X-Amz-Signature=a0e730d6ecf0f78e9ff55fac1cd596304690e94e2edf70dc6165fb5d23ff4b80&X-Amz-SignedHeaders=host&x-id=GetObject",
+                        "expiry_time": "2023-12-08T17:06:57.305Z"
+                    }
+                }
+            },
+            {
+                "object": "block",
+                "id": "e7145676-9ef4-4d53-a9f4-1e8ebdd95052",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-11T03:13:00.000Z",
+                "last_edited_time": "2023-02-11T03:17:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "Data for the visualizations came from multiple sources. Core content such as companies, key themes, and statistics were delivered using GraphQL via Contentful. Real-time feeds such as Twitter and website articles were passed through a custom-built data service architecture that provided a layer of standardization and caching, whilst also implementing additional search and filter logic and bypassing CORS restrictions. A Slack bot was built for an internal channel, to monitor latest news articles and surface them on the wall.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "Data for the visualizations came from multiple sources. Core content such as companies, key themes, and statistics were delivered using GraphQL via Contentful. Real-time feeds such as Twitter and website articles were passed through a custom-built data service architecture that provided a layer of standardization and caching, whilst also implementing additional search and filter logic and bypassing CORS restrictions. A Slack bot was built for an internal channel, to monitor latest news articles and surface them on the wall.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "c04130ea-d5ac-4859-aa40-b6c385d5611a",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-14T17:28:00.000Z",
+                "last_edited_time": "2023-02-14T17:28:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "image",
+                "image": {
+                    "caption": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "Problems that companies in The Engine face, and how they plan to solve them.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "Problems that companies in The Engine face, and how they plan to solve them.",
+                            "href": null
+                        }
+                    ],
+                    "type": "file",
+                    "file": {
+                        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/ba27abef-4bbc-4834-b02a-65197fa7427a/42fc96ec-c00a-411a-965c-a0fe52b1d447/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45HZZMZUHI%2F20231208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20231208T160657Z&X-Amz-Expires=3600&X-Amz-Signature=4019784538412182f8b97bf870c8779c2251e89732c5712a664eb86b4e1bfbc5&X-Amz-SignedHeaders=host&x-id=GetObject",
+                        "expiry_time": "2023-12-08T17:06:57.308Z"
+                    }
+                }
+            },
+            {
+                "object": "block",
+                "id": "abf861b0-3b77-4be8-8eb1-544fb6c55ed1",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-07T21:49:00.000Z",
+                "last_edited_time": "2023-02-13T04:18:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "The end product was an innovative and sophisticated content-driven artwork that successfully positioned The Engine and Tough Tech beyond the walls of the new headquarters, and expressed the transformative significance of the problems that founders and their companies are tackling. The application was designed to engage audiences at hosted and public events, the general community, and to investors across the capital stack as well as strategic partners.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "The end product was an innovative and sophisticated content-driven artwork that successfully positioned The Engine and Tough Tech beyond the walls of the new headquarters, and expressed the transformative significance of the problems that founders and their companies are tackling. The application was designed to engage audiences at hosted and public events, the general community, and to investors across the capital stack as well as strategic partners.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            },
+            {
+                "object": "block",
+                "id": "a5a38303-c7a2-46e9-9636-1fa8b24e638d",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-11T03:06:00.000Z",
+                "last_edited_time": "2023-02-11T03:07:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "image",
+                "image": {
+                    "caption": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "A directory view, rotating through the companies in The Engine.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "A directory view, rotating through the companies in The Engine.",
+                            "href": null
+                        }
+                    ],
+                    "type": "file",
+                    "file": {
+                        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/ba27abef-4bbc-4834-b02a-65197fa7427a/3aef8fa3-a7d6-4274-ad0d-5ef10958bc5e/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45HZZMZUHI%2F20231208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20231208T160657Z&X-Amz-Expires=3600&X-Amz-Signature=4c049dbb67add69b2041ce424d3ac49f470f2f396514f8e206881ea2e3015260&X-Amz-SignedHeaders=host&x-id=GetObject",
+                        "expiry_time": "2023-12-08T17:06:57.305Z"
+                    }
+                }
+            },
+            {
+                "object": "block",
+                "id": "46ebe4b3-ced6-4893-b8ee-dbe2cb57520b",
+                "parent": {
+                    "type": "page_id",
+                    "page_id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0"
+                },
+                "created_time": "2023-02-07T21:49:00.000Z",
+                "last_edited_time": "2023-02-13T04:18:00.000Z",
+                "created_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "last_edited_by": {
+                    "object": "user",
+                    "id": "850b2956-a12b-4dd0-a6bd-d72a0f8cd68f"
+                },
+                "has_children": false,
+                "archived": false,
+                "type": "paragraph",
+                "paragraph": {
+                    "rich_text": [
+                        {
+                            "type": "text",
+                            "text": {
+                                "content": "The flexibility of the code allowed for faster structural changes, making last-minute tweaks feasible. This project demonstrated Sosolimited's ability to develop advanced, customized solutions in order to achieve the client’s goals, and I was happy to help bring that to life with some creative code.",
+                                "link": null
+                            },
+                            "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                            },
+                            "plain_text": "The flexibility of the code allowed for faster structural changes, making last-minute tweaks feasible. This project demonstrated Sosolimited's ability to develop advanced, customized solutions in order to achieve the client’s goals, and I was happy to help bring that to life with some creative code.",
+                            "href": null
+                        }
+                    ],
+                    "color": "default"
+                }
+            }
+        ]
+    },
+    {
+        "id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0",
         "title": "uShapp Shoes Treatment Web",
         "listed": true,
         "slug": "https://ushapp.000webhostapp.com/",
