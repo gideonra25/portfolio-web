@@ -17,7 +17,7 @@
             <h2 class="my-4" itemprop="description">Front end developer with enthusiasm for designing and programming reative websites / applications.</h2>
             <div itemprop="knowsAbout">
               <p>
-                Hey I’m Gideon, and I'm based in Semarang, Indonesia. My work revolves around creating
+                Hey I’m Gideon, and I'm based in Bandung, Indonesia. My work revolves around creating
                 unique interactive experiences with browser-based technology. I specialize in <a href="https://react.dev/" target="_blank" class="mouse-sm">React</a>/<a
                   href="https://vuejs.org/" target="_blank" class="mouse-sm">Vue</a>, and <a
                   href="https://nextjs.org/"
