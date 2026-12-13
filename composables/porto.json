@@ -1,5 +1,50 @@
 [
         {
+            "id": "0d8f7e04-ba61-4ff0-9c9a-1945387019d0",
+            "title": "Truck Distributor ERP",
+            "listed": true,
+            "slug": "https://portal.lancarjayamotor.com/",
+            "type": "Experienced Project",
+            "videoWebm": null,
+            "videoMP4": null,
+            "cover": "/port15.png",
+            "client": null,
+            "clientLogo": null,
+            "partner": null,
+            "completed": 2026,
+            "stack": [
+                {
+                    "id": "a5622ce1-714e-4856-8261-a1021c029f23",
+                    "name": "Laravel",
+                    "color": "red"
+                },
+                {
+                    "id": "6aea19ca-3c3d-4824-b305-100ca36ba81b",
+                    "name": "Vue",
+                    "color": "green"
+                },
+                {
+                    "id": "5e3da3be-5485-42e6-b731-a9e478d9b175",
+                    "name": "Inertia.js",
+                    "color": "purple"
+                },
+                {
+                    "id": "7dca0864-eeea-49e3-8da1-474165496d44",
+                    "name": "Tailwind",
+                    "color": "blue"
+                },
+                {
+                    "id": "3d9d54c3-9d86-46df-9854-4305fa1e22f9",
+                    "name": "TypeScript",
+                    "color": "yellow"
+                }
+            ],
+            "role": "Full Stack Developer",
+            "lead": "A modular ERP for a truck distributor covering the whole vehicle sales pipeline, from lead and quotation to delivery and registration, plus aftersales service, warranty, inventory and finance, with a shared multi-step approval workflow and a customer portal.",
+            "awards": null,
+            "pageContent": []
+        },
+        {
         "id": "9871fec5-0385-4d4b-8e96-e9a9752e8be0",
         "title": "RRI Digital",
         "listed": true,

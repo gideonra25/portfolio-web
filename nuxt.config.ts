@@ -12,6 +12,15 @@ export default defineNuxtConfig({
   css: ["@/assets/scss/app.scss"],
 
   vite: {
+      css: {
+          preprocessorOptions: {
+              scss: {
+                  // Bootstrap 5 still uses legacy Sass APIs; hide the noisy deprecation warnings
+                  quietDeps: true,
+                  silenceDeprecations: ['legacy-js-api', 'import', 'global-builtin', 'color-functions', 'if-function'],
+              },
+          },
+      },
       server: {
           hmr: {
               port: 5050
