@@ -1,7 +1,7 @@
 <template>
   <NuxtLink to="/">
     <img class="main-logo mouse-md" :src="'/icon-' + type + '.svg'" :width="size" :height="size"
-         alt="A small icon with a circle that merges into a square and the text MW">
+         alt="Gideon Ramot logo: a bold G with a teal spark">
   </NuxtLink>
 </template>
 

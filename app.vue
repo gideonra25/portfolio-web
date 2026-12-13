@@ -121,7 +121,7 @@ useHead({
     }
   ],
   link: [
-    {rel: 'icon', type: 'image/svg', href: '/icon-dark.svg'},
+    {rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg'},
     {
       rel: 'stylesheet',
       href: 'https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap'
