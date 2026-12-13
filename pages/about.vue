@@ -8,7 +8,7 @@
             <NuxtLink class="back-link mouse-md mt-4 mt-lg-0 mb-5 mb-lg-0 d-block text-end text-md-start" to="/">Back<i class="fa-solid fa-chevron-right fa-2x ps-3"></i></NuxtLink>
             <CodeTag class="mt-5 mb-5 d-none d-lg-block">about</CodeTag>
             <div class="d-flex flex-row align-items-center mb-5">
-              <img src="~assets/images/headshot.jpg" alt="Hey I'm Simon" class="headshot me-4 me-lg-5">
+              <img src="~assets/images/headshot.jpg" alt="Hey I'm Gideon" class="headshot me-4 me-lg-5">
               <div>
                 <h1 class="mb-1" itemprop="name">Gideon Ramot A P</h1>
                 <StatusIndicator type="dark"/>

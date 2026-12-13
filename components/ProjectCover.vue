@@ -26,8 +26,7 @@
         <i class="fa-solid fa-arrow-up-right-from-square fa-2x open-arrow"></i>
         <video ref="video" :style="elementStyle" class="project-cover__video mouse-md" loop="true" muted
                :autoplay="isFocused ? true : null" playsinline :poster="currentPortfolioItem['cover']">
-          <source :src="currentPortfolioItem['videoWebm']" type="video/webm">
-          <source :src="currentPortfolioItem['videoMP4']" type="video/mp4">
+          <source v-if="currentPortfolioItem['videoWebm']" :src="currentPortfolioItem['videoWebm']" type="video/webm">
         </video>
       </div>
     </NuxtLink>

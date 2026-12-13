@@ -194,7 +194,7 @@ onMounted(() => {
       return;
     }
     if (event.key === 'Enter') {
-      return navigateTo('/portfolio/' + portfolioData.value[selected.value]["slug"]);
+      return window.open(portfolioData.value[selected.value]["slug"], '_blank');
     }
   });
 

@@ -52,7 +52,7 @@ useHead({
     {
       hid: 'og:url',
       name: 'og:url',
-      content: 'https://marchantweb.com'
+      content: 'https://gideonrap.vercel.app'
     },
     {
       hid: 'og:title',
@@ -67,7 +67,7 @@ useHead({
     {
       hid: 'og:image',
       name: 'og:image',
-      content: 'https://marchantweb.com/cover.jpg'
+      content: 'https://gideonrap.vercel.app/cover.jpg'
     },
     {
       hid: 'og:image:alt',
@@ -95,19 +95,9 @@ useHead({
       content: 'summary_large_image'
     },
     {
-      hid: 'twitter:site',
-      name: 'twitter:site',
-      content: '@marchantweb'
-    },
-    {
-      hid: 'twitter:creator',
-      name: 'twitter:creator',
-      content: '@marchantweb'
-    },
-    {
       hid: 'twitter:url',
       name: 'twitter:url',
-      content: 'https://marchantweb.com'
+      content: 'https://gideonrap.vercel.app'
     },
     {
       hid: 'twitter:title',
@@ -122,7 +112,7 @@ useHead({
     {
       hid: 'twitter:image',
       name: 'twitter:image',
-      content: 'https://marchantweb.com/cover.jpg'
+      content: 'https://gideonrap.vercel.app/cover.jpg'
     },
     {
       hid: 'twitter:image:alt',
@@ -132,7 +122,6 @@ useHead({
   ],
   link: [
     {rel: 'icon', type: 'image/svg', href: '/icon-dark.svg'},
-    {rel: 'preconnect', href: 'https://api.marchantweb.com'},
     {
       rel: 'stylesheet',
       href: 'https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap'
