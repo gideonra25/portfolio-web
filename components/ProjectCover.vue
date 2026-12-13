@@ -128,7 +128,7 @@ watch(() => props.isFocused, (isFocused) => {
 
 
 .project-cover__type {
-  color: #AFBFD6;
+  color: var(--muted, #AFBFD6);
   opacity: 0;
   transition: opacity 0.6s ease;
 }

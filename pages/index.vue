@@ -6,7 +6,7 @@
     <div id="bottom-bar" class="container-xxxl">
       <div class="row mb-3 mb-lg-5 mb-xxl-6 justify-content-between align-items-end">
         <div class="col-11 col-sm-7 col-xxl-5 col-xxxl-5">
-          <i class="fa-solid fa-wand-sparkles lead-icon mb-4 mb-lg-5 mouse-md" aria-hidden="true"></i>
+          <ThemeSpell class="mb-4 mb-lg-5"/>
           <h1 class="visually-hidden">{{ heading }}</h1>
           <h1 class="lead mouse-lg" v-once>
             <span class="heading-char" aria-hidden="true"
@@ -80,7 +80,7 @@ const headingChars = heading.split('');
 .lead {
   color: #F2F2F2;
   user-select: none;
-  text-shadow: -1px 0 0 rgb(44, 191, 217), 1px 0 0 rgb(239, 9, 105), 0px 2px 0 rgb(91, 48, 246);
+  text-shadow: -1px 0 0 var(--accent, rgb(44, 191, 217)), 1px 0 0 rgb(239, 9, 105), 0px 2px 0 rgb(91, 48, 246);
   transition: text-shadow 0.1s ease-in-out;
 
   @media screen and (max-width: 992px) {
@@ -91,32 +91,6 @@ const headingChars = heading.split('');
     pointer-events: none;
     color: #F2F2F2;
     user-select: none;
-  }
-}
-
-.lead-icon {
-  color: #F2F2F2;
-  font-size: 40px;
-  text-shadow: 0 22px 30px rgba(0, 0, 0, 0.2), 2px 2px 1px rgba(206, 89, 55, 0);
-  animation: leadIconAnimation 1s ease-in-out forwards;
-  animation-delay: 1s;
-  opacity: 0;
-  transform: translateX(20px);
-
-  @media screen and (max-width: 992px) {
-    font-size: 28px;
-    /* font-weight: 400 !important; */
-  }
-}
-
-@keyframes leadIconAnimation {
-  0% {
-    opacity: 0;
-    transform: translateX(20px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
   }
 }
 

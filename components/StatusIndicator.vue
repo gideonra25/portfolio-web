@@ -28,7 +28,7 @@ const indicatorClasses = computed(() => {
 <style lang="scss" scoped>
 
 .status-indicator {
-  color: #AFBFD6;
+  color: var(--muted, #AFBFD6);
   cursor: default;
   font-size: 0.9rem;
 
@@ -42,7 +42,7 @@ const indicatorClasses = computed(() => {
   width: 9px;
   height: 9px;
   border-radius: 50%;
-  background-color: #12A9B2;
+  background-color: var(--accent, #12A9B2);
   margin-right: 8px;
   position: relative;
 
@@ -53,7 +53,7 @@ const indicatorClasses = computed(() => {
     width: 100%;
     height: 100%;
     border-radius: 50%;
-    background-color: #1BBE8D;
+    background-color: var(--accent-light, #1BBE8D);
     opacity: 0.5;
     animation: ping 2s cubic-bezier(0, 0, .3, 1) infinite;
   }

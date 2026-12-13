@@ -80,8 +80,10 @@ const heroRipple = useState('heroRipple', () => 0);
 // The background tints itself with a colour per project
 const heroProjectIndex = useState('heroProjectIndex', () => 0);
 heroProjectIndex.value = 0;
+const heroRippleCenter = useState('heroRippleCenter', () => [0, -0.1]);
 const setSelected = (index) => {
   if (index !== selected.value) {
+    heroRippleCenter.value = [0, -0.1];
     heroRipple.value++;
   }
   selected.value = index;
@@ -264,7 +266,7 @@ function setupDraggable() {
 
 h1 {
   color: #F2F2F2;
-  text-shadow: -1px -1px 0px rgb(54, 201, 227), 1px 1px 0px rgb(255, 0, 106), 0px 4px 10px rgb(0 0 0 / 50%);
+  text-shadow: -1px -1px 0px var(--accent, rgb(54, 201, 227)), 1px 1px 0px rgb(255, 0, 106), 0px 4px 10px rgb(0 0 0 / 50%);
   letter-spacing: 2px;
 }
 

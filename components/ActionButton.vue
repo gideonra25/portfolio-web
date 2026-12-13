@@ -22,7 +22,7 @@ const props = defineProps({
 <style lang="scss" scoped>
 
 .action-button{
-  background-color: #12A9B2;
+  background-color: var(--accent, #12A9B2);
   border: none;
   color: white;
   padding: 15px 45px;

@@ -153,8 +153,21 @@ const getScene = (path) => {
 };
 
 // Ripple shown when the selected project changes (strength fades 1 -> 0 while time runs)
-const ripple = {strength: 0, time: 0};
+const ripple = {strength: 0, time: 0, center: [0, -0.1]};
 const heroRipple = useState('heroRipple', () => 0);
+// Where the next ripple starts, in -1..1 canvas coordinates (the projects page uses the default, the wand its own spot)
+const heroRippleCenter = useState('heroRippleCenter', () => [0, -0.1]);
+
+// Site theme (wand easter egg): blended smoothly into the shader whenever the active or previewed theme changes
+const {active: activeTheme} = useTheme();
+const themeGl = structuredClone(activeTheme.value.shader);
+watch(activeTheme, (theme) => {
+  const {shadow, mid, high, ...values} = theme.shader;
+  gsap.to(themeGl, {...values, duration: 1.4, ease: 'power2.inOut', overwrite: true});
+  for (const [key, target] of [['shadow', shadow], ['mid', mid], ['high', high]]) {
+    gsap.to(themeGl[key], {endArray: target, duration: 1.4, ease: 'power2.inOut', overwrite: true});
+  }
+});
 
 // Reactive WebGL variables
 const {width, height} = useWindowSize();
@@ -237,6 +250,15 @@ const initWebGLComponent = () => {
   locations.mouseGlow = gl.getUniformLocation(program, "uMouseGlow");
   locations.morph = gl.getUniformLocation(program, "uMorph");
   locations.morphContact = gl.getUniformLocation(program, "uMorphContact");
+  locations.rippleCenter = gl.getUniformLocation(program, "uRippleCenter");
+  locations.themeMix = gl.getUniformLocation(program, "uThemeMix");
+  locations.themeShadow = gl.getUniformLocation(program, "uThemeShadow");
+  locations.themeMid = gl.getUniformLocation(program, "uThemeMid");
+  locations.themeHigh = gl.getUniformLocation(program, "uThemeHigh");
+  locations.scanline = gl.getUniformLocation(program, "uScanline");
+  locations.grid = gl.getUniformLocation(program, "uGrid");
+  locations.aurora = gl.getUniformLocation(program, "uAurora");
+  locations.sunset = gl.getUniformLocation(program, "uSunset");
   locations.localMouse = gl.getUniformLocation(program, "uLocalMouse");
 
 }
@@ -278,7 +300,7 @@ const renderWebGLComponent = () => {
 
     // Pass the time uniform. Phase advances by the scene speed, so speed changes stay smooth
     time++;
-    phase += 0.01 * scene.speed;
+    phase += 0.01 * scene.speed * themeGl.speed;
     gl.uniform1f(locations.time, phase);
 
     // Pass the resolution uniform
@@ -305,6 +327,17 @@ const renderWebGLComponent = () => {
     gl.uniform1f(locations.mouseGlow, scene.mouseGlow);
     gl.uniform1f(locations.morph, scene.morph);
     gl.uniform1f(locations.morphContact, scene.morphContact);
+    gl.uniform2f(locations.rippleCenter, ripple.center[0], ripple.center[1]);
+
+    // Theme
+    gl.uniform1f(locations.themeMix, themeGl.mix);
+    gl.uniform3f(locations.themeShadow, themeGl.shadow[0], themeGl.shadow[1], themeGl.shadow[2]);
+    gl.uniform3f(locations.themeMid, themeGl.mid[0], themeGl.mid[1], themeGl.mid[2]);
+    gl.uniform3f(locations.themeHigh, themeGl.high[0], themeGl.high[1], themeGl.high[2]);
+    gl.uniform1f(locations.scanline, themeGl.scanline);
+    gl.uniform1f(locations.grid, themeGl.grid);
+    gl.uniform1f(locations.aurora, themeGl.aurora);
+    gl.uniform1f(locations.sunset, themeGl.sunset);
 
     // Cursor relative to the canvas, which is moved and scaled by CSS on about/contact
     const rect = canvas.value.getBoundingClientRect();
@@ -364,6 +397,7 @@ const scene = {...getScene(route.path)};watch(() => route.path, (newPath) => {
  */
 watch(heroRipple, () => {
   gsap.killTweensOf(ripple);
+  ripple.center = [...heroRippleCenter.value];
   ripple.time = 0;
   ripple.strength = 1;
   gsap.to(ripple, {time: 2.5, duration: 2.5, ease: "none"});
@@ -456,7 +490,7 @@ body.fixed-webgl {
     backface-visibility: hidden;
     border-radius: 10px;
     overflow: hidden;
-    box-shadow: rgb(50 50 93 / 20%) 0 40px 20px -20px, #12b2ad -80px 13px 156px -120px;
+    box-shadow: rgb(50 50 93 / 20%) 0 40px 20px -20px, var(--accent, #12b2ad) -80px 13px 156px -120px;
     transition: all 2.5s cubic-bezier(0.5, 0, 0, 1);
     clip-path: polygon(-10% -10%, 110% -10%, 110% 110%, -10% 110%);
 
@@ -475,7 +509,7 @@ body.fixed-webgl {
     backface-visibility: hidden;
     border-radius: 10px;
     overflow: hidden;
-    box-shadow: rgb(50 50 93 / 20%) 0 40px 20px -20px, #12b2ad -80px 13px 156px -120px;
+    box-shadow: rgb(50 50 93 / 20%) 0 40px 20px -20px, var(--accent, #12b2ad) -80px 13px 156px -120px;
     transition: transform 1.5s cubic-bezier(0.85, 0, 0.15, 1);
     clip-path: polygon(-10% -10%, 110% -10%, 110% 110%, -10% 110%);
 
@@ -510,7 +544,7 @@ body.fixed-webgl {
   left: 0;
   bottom: 0;
   width: 220px;
-  background-color: #E6ECF3;
+  background-color: var(--panel, #E6ECF3);
   height: 100%;
   z-index: 2;
   transition: transform 2s cubic-bezier(0.65, 0, 0.15, 1);

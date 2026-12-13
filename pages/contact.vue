@@ -10,7 +10,7 @@
           <h1 class="mb-4">Let's Chat</h1>
           <p class="mb-4">Feel free to get in touch anytime. I'm open to discussing ideas, feasibility, scheduling, and more. Whether you have questions or just want to say hello, that's great too.</p>
           <h2 class="mb-7"><a href="mailto:gideonnoedigp2504@gmail.com" target="blank" class="mouse-md"
-                                style="color: #12A9B2">gideonnoedigp2504@gmail.com</a></h2>
+                                style="color: var(--accent, #12A9B2)">gideonnoedigp2504@gmail.com</a></h2>
           <h3 class="mb-3">Collaboration Session</h3>
           <p class="mb-4">If you want to dive more into project specifics, you can contact me for a further meeting, and see if we're a good fit.</p>
           <ActionButton to="https://wa.me/6289648410773" target="_blank">

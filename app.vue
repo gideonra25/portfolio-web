@@ -9,6 +9,11 @@
     <NuxtPage/>
   </NuxtLayout>
 
+  <!-- Falling leaves / petals for the seasonal themes (wand easter egg) -->
+  <client-only>
+    <ThemeParticles/>
+  </client-only>
+
   <!-- Dynamic Cursor Element -->
   <client-only>
     <LazyCursor/>
@@ -19,6 +24,12 @@
 
 <script setup>
 import {useHead} from "nuxt/app";
+import {themeFavicon} from "~/utils/logo";
+
+// The browser colour and favicon follow the wand theme (see composables/useTheme.js)
+const {active: activeTheme} = useTheme();
+const themeColor = computed(() => activeTheme.value.accent);
+const favicon = computed(() => activeTheme.value.id === 'deepsea' ? '/favicon.svg' : themeFavicon(activeTheme.value));
 
 useHead({
   title: 'Gideon Ramot | Software Engineer',
@@ -37,7 +48,7 @@ useHead({
     {
       hid: 'theme-color',
       name: 'theme-color',
-      content: '#12A9B2'
+      content: themeColor
     },
     {
       hid: 'robots',
@@ -121,7 +132,7 @@ useHead({
     }
   ],
   link: [
-    {rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg'},
+    {rel: 'icon', type: 'image/svg+xml', href: favicon},
     {
       rel: 'stylesheet',
       href: 'https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap'

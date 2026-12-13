@@ -41,7 +41,7 @@ const codeLineClasses = computed(() => {
     display: block;
     width: fit-content;
     padding: 6px 10px;
-    background-color: #12A9B2;
+    background-color: var(--accent, #12A9B2);
     color: rgba(255,255,255,0.5);
     font-family: 'JetBrains Mono', sans-serif;
     font-weight: 400;
