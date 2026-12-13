@@ -1,6 +1,6 @@
 <template>
   <div :class="indicatorClasses">
-    <span class="status-indicator__light" aria-hidden="true"/> Currently in Bandung, INA
+    <span class="status-indicator__light" aria-hidden="true"/> Currently in Jakarta, INA
   </div>
 </template>
 

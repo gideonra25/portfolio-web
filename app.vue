@@ -32,7 +32,7 @@ useHead({
     {
       hid: 'description',
       name: 'description',
-      content: 'Hey I’m Gideon, and I\'m based in Bandung, Indonesia. My work revolves around creating unique interactive experiences with browser-based technology. I specialize in programming with React, Vue and Next although I come from an extensive UI/UX engineer background. I love writing code but I\'m also experienced in UI design, with a keen eye for detail and an understanding of interaction design and best practices. I often lead projects from ideation and architecture through implementation.'
+      content: 'Hey I’m Gideon, and I\'m based in Jakarta, Indonesia. My work revolves around creating unique interactive experiences with browser-based technology. I specialize in programming with React, Vue and Next although I come from an extensive UI/UX engineer background. I love writing code but I\'m also experienced in UI design, with a keen eye for detail and an understanding of interaction design and best practices. I often lead projects from ideation and architecture through implementation.'
     },
     {
       hid: 'theme-color',
@@ -77,7 +77,7 @@ useHead({
     {
       hid: 'og:description',
       name: 'og:description',
-      content: 'Hey I’m Gideon, and I\'m based in Bandung, Indonesia. My work revolves around creating unique interactive experiences with browser-based technology. I specialize in programming with React, Vue and Next although I come from an extensive UI/UX engineer background. I love writing code but I\'m also experienced in UI design, with a keen eye for detail and an understanding of interaction design and best practices. I often lead projects from ideation and architecture through implementation.'
+      content: 'Hey I’m Gideon, and I\'m based in Jakarta, Indonesia. My work revolves around creating unique interactive experiences with browser-based technology. I specialize in programming with React, Vue and Next although I come from an extensive UI/UX engineer background. I love writing code but I\'m also experienced in UI design, with a keen eye for detail and an understanding of interaction design and best practices. I often lead projects from ideation and architecture through implementation.'
     },
     {
       hid: 'og:site_name',
@@ -107,7 +107,7 @@ useHead({
     {
       hid: 'twitter:description',
       name: 'twitter:description',
-      content: 'Hey I’m Gideon, front end developer based in Bandung, Indonesia.'
+      content: 'Hey I’m Gideon, front end developer based in Jakarta, Indonesia.'
     },
     {
       hid: 'twitter:image',

@@ -14,30 +14,45 @@
                 <StatusIndicator type="dark"/>
               </div>
             </div>
-            <h2 class="my-4" itemprop="description">Front end developer with enthusiasm for designing and programming reative websites / applications.</h2>
+            <h2 class="my-4" itemprop="description">Software engineer building full-stack business applications, from system architecture to polished interfaces.</h2>
             <div itemprop="knowsAbout">
               <p>
-                Hey I’m Gideon, and I'm based in Bandung, Indonesia. My work revolves around creating
-                unique interactive experiences with browser-based technology. I specialize in <a href="https://react.dev/" target="_blank" class="mouse-sm">React</a>/<a
-                  href="https://vuejs.org/" target="_blank" class="mouse-sm">Vue</a>, and <a
-                  href="https://nextjs.org/"
-                  target="_blank"
-                  class="mouse-sm">Next</a>,
-                although I come from an extensive UI/UX engineer background.
+                I'm Gideon, a software engineer based in Jakarta, Indonesia. I design and build web applications
+                end to end: data models, backend services, and clean, responsive UIs, with
+                <a href="https://laravel.com/" target="_blank" class="mouse-sm">Laravel</a>,
+                <a href="https://vuejs.org/" target="_blank" class="mouse-sm">Vue</a> and
+                <a href="https://react.dev/" target="_blank" class="mouse-sm">React</a>.
               </p>
               <p>
-                I love writing code but I'm also experienced in UI design, with a keen eye for detail and a deep
-                understanding of best practices. I often lead projects from ideation and architecture throughimplementation.
+                Today I architect and develop a modular ERP for a commercial truck distributor. It has eleven
+                business modules covering vehicle sales, aftersales service, warranty, billing, finance and travel
+                management, all running on a shared multi-step approval engine. It also includes role-based access,
+                e-signatures, generated PDF documents and a UI in three languages, backed by automated tests and
+                CI/CD pipelines.
+              </p>
+              <p>
+                My background in UI/UX design means I care about both the system behind a feature and how it
+                feels to use.
               </p>
             </div>
-            <h3 class="mt-5 mb-4">Journey’s Mate</h3>
+
+            <h3 class="mt-5 mb-4">Experience</h3>
+            <ul class="experience-list mb-4">
+              <li><strong>Software Engineer</strong>: commercial truck distributor, enterprise ERP (Laravel, Vue, Inertia)</li>
+              <li><strong>Front End Developer</strong>: RRI Digital &amp; Talenta HUB, media and HR platforms (Next.js, Material UI)</li>
+              <li><strong>Intern</strong>: Telkomsel, network operations dashboard (Next.js, Knex, Nivo)</li>
+              <li><strong>Web Developer</strong>: Bananabyte.id, client web development (React, Express, Prisma)</li>
+            </ul>
+
+            <h3 class="mt-5 mb-4">Toolkit</h3>
             <p class="mb-4">
-              My journey about Front End Specialist, towards what I dream of is not easy, I got Journey’s mate on that journey, such as:
+              Laravel · PHP · Vue · Inertia · React · Next.js · TypeScript · Tailwind CSS · MySQL · Pest ·
+              GitHub Actions · Figma
             </p>
           </div>
           <div class="col-12 col-md-8 col-lg-7 col-xl-6 col-xxxl-6">
             <div class="client-logo__container">
-              <img src="~/assets/images/clients/html.svg" alt="HTML logo" class="client-logo mouse-md">
+              <img src="~/assets/images/clients/laravel.svg" alt="Laravel logo" class="client-logo mouse-md">
               <img src="~/assets/images/clients/css.svg" alt="CSS logo" class="client-logo mouse-md">
               <img src="~/assets/images/clients/js.svg" alt="JS logo" class="client-logo mouse-md">
               <img src="~/assets/images/clients/ts.svg" alt="TS logo" class="client-logo mouse-md">
@@ -57,8 +72,7 @@
               Get in Touch
             </h3>
             <p class="mb-5">
-              Thanks for reading a little bit about me. I’m always happy to chat and provide any helpful advice that I
-              can. You can contact me to see if we’re a good fit, or just email at <a
+              I'm open to new opportunities and collaborations. Get in touch through the contact page, or email me at <a
                 href="mailto:gideonnoedigp2504@gmail.com" class="mouse-sm" itemprop="email">gideonnoedigp2504@gmail.com</a>.
             </p>
             <ActionButton to="/contact" data-aos="fade-up" class="d-none d-lg-block">
@@ -77,11 +91,11 @@
 <script setup>
 
 useHead({
-  title: 'Hey, I\'m Gideon | Front End Developer',
+  title: 'About | Gideon Ramot, Software Engineer',
   meta: [
     {
       name: 'description',
-      content: 'Front end developer with enthusiasm for designing and programming reative websites / applications.'
+      content: 'Software engineer in Jakarta, Indonesia, building full-stack business applications with Laravel, Vue and React, from system architecture to polished interfaces.'
     }
   ],
   bodyAttrs: {
@@ -107,6 +121,16 @@ useHead({
   opacity: 0;
   transform: translateX(-10%) translateZ(0);
   transform-origin: left center;
+}
+
+.experience-list {
+  padding-left: 0;
+  list-style: none;
+
+  li {
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(33, 42, 54, 0.1);
+  }
 }
 
 .client-logo__container {
