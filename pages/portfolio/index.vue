@@ -95,7 +95,7 @@ useHead({
   meta: [
     {
       name: 'description',
-      content: 'Senior front end engineer with 10+ years building creative websites, interactive experiences and custom web software.'
+      content: 'Selected projects by Gideon Ramot: business applications, web platforms and UI design, built with Laravel, Vue, React and Next.js.'
     }
   ]
 });

@@ -9,7 +9,7 @@
           <CodeTag class="mt-5 mb-3">contact</CodeTag>
           <h1 class="mb-4">Let's Chat</h1>
           <p class="mb-4">Feel free to get in touch anytime. I'm open to discussing ideas, feasibility, scheduling, and more. Whether you have questions or just want to say hello, that's great too.</p>
-          <h2 class="mb-7"><a href="mailto:gideonnoedigp2504@gmail.com" target="blank" class="mouse-md"
+          <h2 class="mb-7"><a href="mailto:gideonnoedigp2504@gmail.com" class="mouse-md"
                                 style="color: var(--accent, #12A9B2)">gideonnoedigp2504@gmail.com</a></h2>
           <h3 class="mb-3">Collaboration Session</h3>
           <p class="mb-4">If you want to dive more into project specifics, you can contact me for a further meeting, and see if we're a good fit.</p>
@@ -30,11 +30,11 @@
 import {useScriptTag} from '@vueuse/core'
 
 useHead({
-  title: 'Let\'s Chat - Collaboration Session | Gideon Ramot',
+  title: 'Contact | Gideon Ramot, Software Engineer',
   meta: [
     {
       name: 'description',
-      content: 'Schedule a one-hour initial discovery session for your project, or reach out via email.'
+      content: 'Get in touch with Gideon Ramot about a project, a role or a collaboration, by email or WhatsApp.'
     }
   ],
   bodyAttrs: {

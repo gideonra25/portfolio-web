@@ -13,8 +13,8 @@
       <span class="code--orange">;</span>
     </CodeLine>
 
-    <!-- Import from Orlando -->
-    <CodeLine v-if="route.path === '/about'" number="01" class="import-from-orlando">
+    <!-- Expertise -->
+    <CodeLine v-if="route.path === '/about'" number="01" class="expertise-line">
       <span class="code--orange">const</span>
       <span class="code--yellow">&nbsp;expertise&nbsp;</span>
       <span class="code--white">= [...</span>
@@ -26,7 +26,7 @@
     </CodeLine>
 
     <!-- Await Fetch Contact -->
-    <CodeLine v-if="route.path === '/contact'" number="03" class="await-fetch-contact">
+    <CodeLine v-if="route.path === '/contact'" number="02" class="await-fetch-contact">
       <span class="code--orange">await</span>
       <span class="code--orange">&nbsp;$fetch</span>
       <span class="code--white">(</span>
@@ -421,7 +421,6 @@ const heroClasses = computed(() => {
   return {
     'hero--about': route.path === '/about',
     'hero--contact': route.path === '/contact',
-    'hero--portfolio-single': route.path.startsWith('/portfolio/'),
   }
 });
 
@@ -522,14 +521,6 @@ body.fixed-webgl {
     }
 
   }
-
-  &.hero--portfolio-single {
-    clip-path: polygon(0 0, 100% 0, 100% 50%, 0 65%);
-
-    @media screen and (max-width: 992px) {
-      clip-path: polygon(0 0, 100% 0, 100% 35%, 0 52%);
-    }
-  }
 }
 
 #hero-canvas {
@@ -582,7 +573,7 @@ body.fixed-webgl {
   }
 }
 
-.import-from-orlando {
+.expertise-line {
   position: absolute;
   top: 260px;
   left: 40px;

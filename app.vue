@@ -33,7 +33,6 @@ const favicon = computed(() => activeTheme.value.id === 'deepsea' ? '/favicon.sv
 
 useHead({
   title: 'Gideon Ramot | Software Engineer',
-  viewport: 'width=device-width, initial-scale=1, maximum-scale=1',
   lang: 'en-US',
   charset: 'utf-8',
   htmlAttrs: {

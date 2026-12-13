@@ -1,7 +1,7 @@
 <template>
   <div class="row mb-5 align-items-end d-none d-lg-flex">
     <div class="col-auto d-flex align-items-center" itemscope itemtype="https://schema.org/Person">
-      <MWIcon/>
+      <SiteLogo/>
       <h1 class="bottom-navigation__title ms-4"><span itemprop="name">Gideon Ramot Aprilliano</span><br><span itemprop="jobTitle">Software Engineer</span></h1>
     </div>
     <div class="col-5 col-xl-4 ms-5 mb-3 me-auto">

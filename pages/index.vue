@@ -30,8 +30,8 @@
       <BottomBar/>
     </div>
 
-    <div id="awwwards" class="d-none d-lg-block"><a
-        href="https://www.cakeresume.com/s--TyC10oLRzCOMYkSWsszawg--/gideon-ramot-aprilliano-panjaitan" target="_blank" class="mouse-md">
+    <div id="cv-tab" class="d-none d-lg-block"><a
+        href="https://www.cakeresume.com/s--TyC10oLRzCOMYkSWsszawg--/gideon-ramot-aprilliano-panjaitan" target="_blank" rel="noopener noreferrer" class="mouse-md">
       <svg width="54" height="172" viewBox="0 0 54 172" fill="none" xmlns="http://www.w3.org/2000/svg">
         <g clip-path="url(#clip0_418_2)">
         <path d="M0 0H53.08V171.358H0V0Z" fill="white"/>
@@ -109,9 +109,9 @@ const headingChars = heading.split('');
   }
 }
 
-#awwwards {
+#cv-tab {
   transform: translateX(100%);
-  animation: animateAwwwardsIn 1s ease-out forwards;
+  animation: animateCvTabIn 1s ease-out forwards;
   animation-delay: 1.8s;
   position: fixed;
   z-index: 999;
@@ -131,7 +131,7 @@ const headingChars = heading.split('');
   }
 }
 
-@keyframes animateAwwwardsIn {
+@keyframes animateCvTabIn {
   0% {
     transform: translateX(100%);
   }

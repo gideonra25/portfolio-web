@@ -19,9 +19,9 @@
               <p>
                 I'm Gideon, a software engineer based in Jakarta, Indonesia. I design and build web applications
                 end to end: data models, backend services, and clean, responsive UIs, with
-                <a href="https://laravel.com/" target="_blank" class="mouse-sm">Laravel</a>,
-                <a href="https://vuejs.org/" target="_blank" class="mouse-sm">Vue</a> and
-                <a href="https://react.dev/" target="_blank" class="mouse-sm">React</a>.
+                <a href="https://laravel.com/" target="_blank" rel="noopener noreferrer" class="mouse-sm">Laravel</a>,
+                <a href="https://vuejs.org/" target="_blank" rel="noopener noreferrer" class="mouse-sm">Vue</a> and
+                <a href="https://react.dev/" target="_blank" rel="noopener noreferrer" class="mouse-sm">React</a>.
               </p>
               <p>
                 Today I architect and develop a modular ERP for a commercial truck distributor. It has eleven
