@@ -21,7 +21,7 @@
 import {useHead} from "nuxt/app";
 
 useHead({
-  title: 'Gideon Ramot | Front End Developer',
+  title: 'Gideon Ramot | Software Engineer',
   viewport: 'width=device-width, initial-scale=1, maximum-scale=1',
   lang: 'en-US',
   charset: 'utf-8',
@@ -32,7 +32,7 @@ useHead({
     {
       hid: 'description',
       name: 'description',
-      content: 'Hey I’m Gideon, and I\'m based in Jakarta, Indonesia. My work revolves around creating unique interactive experiences with browser-based technology. I specialize in programming with React, Vue and Next although I come from an extensive UI/UX engineer background. I love writing code but I\'m also experienced in UI design, with a keen eye for detail and an understanding of interaction design and best practices. I often lead projects from ideation and architecture through implementation.'
+      content: 'Gideon Ramot is a software engineer based in Jakarta, Indonesia, building full-stack business applications with Laravel, Vue and React, from system architecture to polished interfaces.'
     },
     {
       hid: 'theme-color',
@@ -57,7 +57,7 @@ useHead({
     {
       hid: 'og:title',
       name: 'og:title',
-      content: 'Gideon Ramot | Front End Developer'
+      content: 'Gideon Ramot | Software Engineer'
     },
     {
       hid: 'og:type',
@@ -72,17 +72,17 @@ useHead({
     {
       hid: 'og:image:alt',
       name: 'og:image:alt',
-      content: 'Gideon Ramot | Front End Developer'
+      content: 'Gideon Ramot | Software Engineer'
     },
     {
       hid: 'og:description',
       name: 'og:description',
-      content: 'Hey I’m Gideon, and I\'m based in Jakarta, Indonesia. My work revolves around creating unique interactive experiences with browser-based technology. I specialize in programming with React, Vue and Next although I come from an extensive UI/UX engineer background. I love writing code but I\'m also experienced in UI design, with a keen eye for detail and an understanding of interaction design and best practices. I often lead projects from ideation and architecture through implementation.'
+      content: 'Gideon Ramot is a software engineer based in Jakarta, Indonesia, building full-stack business applications with Laravel, Vue and React, from system architecture to polished interfaces.'
     },
     {
       hid: 'og:site_name',
       name: 'og:site_name',
-      content: 'Gideon Ramot | Front End Developer'
+      content: 'Gideon Ramot | Software Engineer'
     },
     {
       hid: 'og:locale',
@@ -102,12 +102,12 @@ useHead({
     {
       hid: 'twitter:title',
       name: 'twitter:title',
-      content: 'Gideon Ramot | Front End Developer'
+      content: 'Gideon Ramot | Software Engineer'
     },
     {
       hid: 'twitter:description',
       name: 'twitter:description',
-      content: 'Hey I’m Gideon, front end developer based in Jakarta, Indonesia.'
+      content: 'Software engineer in Jakarta, Indonesia, building full-stack business applications.'
     },
     {
       hid: 'twitter:image',
@@ -117,7 +117,7 @@ useHead({
     {
       hid: 'twitter:image:alt',
       name: 'twitter:image:alt',
-      content: 'Gideon Ramot | Front End Developer'
+      content: 'Gideon Ramot | Software Engineer'
     }
   ],
   link: [
