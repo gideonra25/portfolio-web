@@ -5,11 +5,11 @@ export default defineNuxtConfig({
       pageTransition: {name: 'page', mode: 'out-in'},
       head: {
           meta: [{ name: 'viewport', content: 'width=device-width, initial-scale=1' }],
-          script: [{src: 'https://kit.fontawesome.com/9f47c46af7.js', async: true, crossorigin: 'anonymous'},]
       }
   },
 
-  css: ["@/assets/scss/app.scss"],
+  // Font Awesome Free is self-hosted from npm (no external kit script)
+  css: ["@fortawesome/fontawesome-free/css/all.min.css", "@/assets/scss/app.scss"],
 
   vite: {
       css: {

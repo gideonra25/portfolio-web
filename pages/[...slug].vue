@@ -16,7 +16,7 @@
             Looks you've navigated to a broken link.<br><em>Try not doing that again in the future.</em>
           </p>
           <ActionButton to="/" data-aos="fade-up">
-            <i class="fa-sharp fa-solid fa-arrow-up-left"></i>
+            <i class="fa-solid fa-arrow-left"></i>
             Back
           </ActionButton>
         </div>
