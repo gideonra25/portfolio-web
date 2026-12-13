@@ -75,6 +75,19 @@ const selected = ref(0);
 
 const portfolioScrollPercentage = useState('portfolioScrollPercentage', () => 0);
 
+// Bumped whenever the selected project changes; the WebGL background answers with a ripple
+const heroRipple = useState('heroRipple', () => 0);
+// The background tints itself with a colour per project
+const heroProjectIndex = useState('heroProjectIndex', () => 0);
+heroProjectIndex.value = 0;
+const setSelected = (index) => {
+  if (index !== selected.value) {
+    heroRipple.value++;
+  }
+  selected.value = index;
+  heroProjectIndex.value = index;
+};
+
 useHead({
   title: 'Explore Projects | Gideon Ramot',
   meta: [
@@ -109,7 +122,7 @@ const portfolioItemWidth = computed(() => {
 const updateSelected = (selectedIndex) => {
   selectedIndex = selectedIndex < 0 ? 0 : selectedIndex;
   selectedIndex = selectedIndex > portfolioData.value.length - 1 ? portfolioData.value.length - 1 : selectedIndex;
-  selected.value = selectedIndex;
+  setSelected(selectedIndex);
   gsap.killTweensOf("#portfolio-feed");
   gsap.to("#portfolio-feed", {
     x: portfolioItemWidth.value * selected.value * -1,
@@ -132,7 +145,7 @@ const updateDragSelected = function (event) {
   let selectedIndex = Math.floor(Math.abs((this.endX) / portfolioItemWidth.value));
   selectedIndex = selectedIndex < 0 ? 0 : selectedIndex;
   selectedIndex = selectedIndex > portfolioData.value.length - 1 ? portfolioData.value.length - 1 : selectedIndex;
-  selected.value = selectedIndex;
+  setSelected(selectedIndex);
   gsap.killTweensOf(portfolioScrollPercentage);
   gsap.to(portfolioScrollPercentage, {
     value: selected.value * (1 / portfolioData.value.length),

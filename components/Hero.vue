@@ -99,7 +99,62 @@ const locations = {
   initialXOffset: null,
 };
 let time = 0;
+let phase = 0;
 let then = Date.now();
+
+/**
+ * Per-page scene settings. On route change GSAP blends the current values
+ * towards the new page's values, so the background morphs instead of jumping.
+ *  - zoom:          camera position (0 = home close-up, 1 = wide portfolio view)
+ *  - speed:         how fast the surface flows
+ *  - amplitude:     how strong the moving wave is
+ *  - mouseStrength: how strongly the camera follows the cursor
+ *  - swell:         long slow wave rolling diagonally across the surface
+ *  - flow:          turns the surface waves into a sideways current
+ *  - accent:        accent colour [r, g, b] (on /portfolio it comes from PROJECT_ACCENTS)
+ *  - accentMix:     fixed share of the accent in the highlights
+ *  - colorDrift:    how much the highlights breathe towards the accent over time
+ *  - mouseGlow:     soft accent light following the cursor
+ *  - morph:         about: 0 = free-flowing surface, 1 = the same surface folded into a repeating cell pattern
+ *  - morphContact:  contact: same idea, but the surface folds into long diagonal ridges
+ */
+const SCENES = {
+  // Home: a living surface. A slow swell rolls through it, colour breathes teal <-> violet, light follows the visitor
+  '/': {zoom: 0, speed: 1, amplitude: 1, mouseStrength: 1, swell: 1, flow: 0, accent: [0.62, 0.45, 1.0], accentMix: 0, colorDrift: 0.85, mouseGlow: 1, morph: 0, morphContact: 0},
+  // Projects: waves flow sideways with the carousel; every project tints the scene with its own colour
+  '/portfolio': {zoom: 1, speed: 0.7, amplitude: 1, mouseStrength: 0.6, swell: 0.3, flow: 1, accent: [0.40, 0.60, 0.89], accentMix: 0.75, colorDrift: 0, mouseGlow: 0.4, morph: 0, morphContact: 0},
+  // About: the liquid slowly settles into an ordered lattice, from creativity to system architecture
+  '/about': {zoom: 0, speed: 0.35, amplitude: 0.5, mouseStrength: 0.4, swell: 0.4, flow: 0, accent: [0.40, 0.6, 0.89], accentMix: 0, colorDrift: 0, mouseGlow: 0, morph: 1, morphContact: 0},
+  // Contact: like about, the surface settles into order, but as long diagonal ridges reaching outwards (connection)
+  '/contact': {zoom: 0, speed: 0.45, amplitude: 0.5, mouseStrength: 0.6, swell: 0.4, flow: 0, accent: [0.40, 0.6, 0.89], accentMix: 0, colorDrift: 0, mouseGlow: 0.5, morph: 0, morphContact: 1},
+};
+
+// One accent per project on /portfolio, cycled by project index.
+// The first one matches the home page's own teal so Home -> Projects stays calm;
+// neighbouring colours sit close on the colour wheel so each step is a gentle shift.
+const PROJECT_ACCENTS = [
+  [0.40, 0.60, 0.89], // home teal-blue (same as the default highlight)
+  [0.25, 0.80, 0.95], // cyan
+  [0.40, 0.55, 1.0],  // blue
+  [0.62, 0.45, 1.0],  // violet
+  [1.0, 0.45, 0.62],  // rose
+  [1.0, 0.62, 0.35],  // amber
+  [0.45, 0.95, 0.60], // mint
+];
+const heroProjectIndex = useState('heroProjectIndex', () => 0);
+const getProjectAccent = () => [...PROJECT_ACCENTS[heroProjectIndex.value % PROJECT_ACCENTS.length]];
+
+const getScene = (path) => {
+  const scene = structuredClone(SCENES[path] ?? SCENES['/']);
+  if (path === '/portfolio') {
+    scene.accent = getProjectAccent();
+  }
+  return scene;
+};
+
+// Ripple shown when the selected project changes (strength fades 1 -> 0 while time runs)
+const ripple = {strength: 0, time: 0};
+const heroRipple = useState('heroRipple', () => 0);
 
 // Reactive WebGL variables
 const {width, height} = useWindowSize();
@@ -111,6 +166,7 @@ const portfolioScrollPercentage = useState('portfolioScrollPercentage', () => 0)
 
 const focused = useWindowFocus();
 const canvas = ref(null);
+const localMouse = {x: 0.5, y: 0.5};
 const canvasIsVisible = useElementVisibility(canvas);
 
 let enableRendering = computed(() => {
@@ -120,7 +176,8 @@ let enableRendering = computed(() => {
   if (route.path === '/' || route.path === '/portfolio') {
     return true;
   }
-  return !!(route.path.startsWith('/portfolio/') && canvasIsVisible.value === true);
+  // About and Contact show the canvas as a framed panel, so keep animating while it's visible
+  return canvasIsVisible.value === true;
 });
 
 /**
@@ -167,6 +224,21 @@ const initWebGLComponent = () => {
   // Get the location of the portfolio scroll percentage uniform
   locations.portfolioScrollPercentage = gl.getUniformLocation(program, "iPortfolioScrollPercentage");
 
+  // Per-page scene and ripple uniforms
+  locations.amplitude = gl.getUniformLocation(program, "uAmplitude");
+  locations.mouseStrength = gl.getUniformLocation(program, "uMouseStrength");
+  locations.ripple = gl.getUniformLocation(program, "uRipple");
+  locations.rippleTime = gl.getUniformLocation(program, "uRippleTime");
+  locations.swell = gl.getUniformLocation(program, "uSwell");
+  locations.flow = gl.getUniformLocation(program, "uFlow");
+  locations.accent = gl.getUniformLocation(program, "uAccent");
+  locations.accentMix = gl.getUniformLocation(program, "uAccentMix");
+  locations.colorDrift = gl.getUniformLocation(program, "uColorDrift");
+  locations.mouseGlow = gl.getUniformLocation(program, "uMouseGlow");
+  locations.morph = gl.getUniformLocation(program, "uMorph");
+  locations.morphContact = gl.getUniformLocation(program, "uMorphContact");
+  locations.localMouse = gl.getUniformLocation(program, "uLocalMouse");
+
 }
 
 /**
@@ -204,9 +276,10 @@ const renderWebGLComponent = () => {
     gl.bindBuffer(gl.ARRAY_BUFFER, positionBuffer);
     gl.vertexAttribPointer(locations.position, 2, gl.FLOAT, false, 0, 0);
 
-    // Pass the time uniform
+    // Pass the time uniform. Phase advances by the scene speed, so speed changes stay smooth
     time++;
-    gl.uniform1f(locations.time, time * 0.01);
+    phase += 0.01 * scene.speed;
+    gl.uniform1f(locations.time, phase);
 
     // Pass the resolution uniform
     gl.uniform2f(locations.resolution, width.value, height.value);
@@ -217,7 +290,27 @@ const renderWebGLComponent = () => {
     gl.uniform2f(locations.mouse, (1 / width.value) * outputX.value, (1 / height.value) * outputY.value);
 
     // Pass the zoom offset uniform
-    gl.uniform1f(locations.zoomOffset, zoomOffset.value);
+    gl.uniform1f(locations.zoomOffset, scene.zoom);
+
+    // Pass the per-page scene and ripple uniforms
+    gl.uniform1f(locations.amplitude, scene.amplitude);
+    gl.uniform1f(locations.mouseStrength, scene.mouseStrength);
+    gl.uniform1f(locations.ripple, ripple.strength);
+    gl.uniform1f(locations.rippleTime, ripple.time);
+    gl.uniform1f(locations.swell, scene.swell);
+    gl.uniform1f(locations.flow, scene.flow);
+    gl.uniform3f(locations.accent, scene.accent[0], scene.accent[1], scene.accent[2]);
+    gl.uniform1f(locations.accentMix, scene.accentMix);
+    gl.uniform1f(locations.colorDrift, scene.colorDrift);
+    gl.uniform1f(locations.mouseGlow, scene.mouseGlow);
+    gl.uniform1f(locations.morph, scene.morph);
+    gl.uniform1f(locations.morphContact, scene.morphContact);
+
+    // Cursor relative to the canvas, which is moved and scaled by CSS on about/contact
+    const rect = canvas.value.getBoundingClientRect();
+    localMouse.x += ((x.value - rect.left) / rect.width - localMouse.x) * 0.1;
+    localMouse.y += ((y.value - window.scrollY - rect.top) / rect.height - localMouse.y) * 0.1;
+    gl.uniform2f(locations.localMouse, localMouse.x, localMouse.y);
 
     // Pass the initial X offset uniform
     gl.uniform1f(locations.initialXOffset, initialXOffset.value);
@@ -257,21 +350,34 @@ onMounted(() => {
  * @type {*}
  */
 const route = useRoute();
-let zoomOffset = ref(route.path === '/portfolio' ? 1 : 0);
-watch(() => route.path, (newVal, oldVal) => {
-  if (newVal === "/portfolio") {
-    gsap.to(zoomOffset, {
-      duration: 5,
-      value: 1,
-      ease: "power1.out"
-    });
-  } else {
-    gsap.to(zoomOffset, {
-      duration: 5,
-      value: 0,
-      ease: "power1.inOut"
-    });
+const scene = {...getScene(route.path)};watch(() => route.path, (newPath) => {
+  const {accent, ...target} = getScene(newPath);
+  const ease = newPath === '/portfolio' ? "power1.out" : "power1.inOut";
+  gsap.killTweensOf(scene);
+  gsap.to(scene, {...target, duration: 5, ease});
+  // The accent array is tweened in place so the render loop keeps reading the same array
+  gsap.to(scene.accent, {endArray: accent, duration: 3, ease, overwrite: true});
+});
+
+/**
+ * Send a ripple across the surface whenever the selected project changes
+ */
+watch(heroRipple, () => {
+  gsap.killTweensOf(ripple);
+  ripple.time = 0;
+  ripple.strength = 1;
+  gsap.to(ripple, {time: 2.5, duration: 2.5, ease: "none"});
+  gsap.to(ripple, {strength: 0, duration: 2.5, ease: "power2.in"});
+});
+
+/**
+ * On the projects page, shift the accent colour to the newly selected project's colour
+ */
+watch(heroProjectIndex, () => {
+  if (route.path !== '/portfolio') {
+    return;
   }
+  gsap.to(scene.accent, {endArray: getProjectAccent(), duration: 1.6, ease: "power2.out", overwrite: true});
 });
 
 /**
