@@ -2,6 +2,7 @@
   <section class="page">
 
     <NavMenu/>
+    <MobileLogo/>
 
     <div class="container-xxxl pt-4 pt-lg-6">
       <div class="row justify-content-between">

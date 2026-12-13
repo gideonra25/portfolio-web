@@ -30,10 +30,14 @@ import {useWindowSize} from "@vueuse/core";
 const {x, y} = useMouse();
 const {width} = useWindowSize();
 
+// Mouse and window size only exist in the browser: decide after mounting so the server render matches
+const mounted = ref(false);
+onMounted(() => { mounted.value = true; });
+
 const navClasses = computed(() => {
   return {
     'nav-container': true,
-    'nav-container--open': y.value < 180 && x.value > Math.min((width.value / 2), width.value - 800)
+    'nav-container--open': mounted.value && y.value < 180 && x.value > Math.min((width.value / 2), width.value - 800)
   }
 });
 

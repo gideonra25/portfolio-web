@@ -2,6 +2,7 @@
   <section class="page">
 
     <NavMenu/>
+    <MobileLogo/>
 
     <div id="bottom-bar" class="container-xxxl">
       <div class="row mb-3 mb-lg-5 mb-xxl-6 justify-content-between align-items-end">
@@ -14,9 +15,9 @@
                   v-for="(char, index) in headingChars">{{ char }}
             </span>
           </h1>
-          <ActionButton to="/portfolio" data-aos="fade-right" class="d-block d-lg-none mt-4 mb-4">
-            Explore <i class="fa-solid fa-arrow-right-long fa-lg ps-2"></i>
-          </ActionButton>
+          <div class="d-lg-none mt-4 mb-3" data-aos="fade-right">
+            <ExploreLink/>
+          </div>
           <NuxtLink class="back-link mouse-md d-inline-block d-lg-none me-5" to="/about">About<i
               class="fa-solid fa-square-arrow-up-right fa-lg ps-2"></i></NuxtLink>
           <NuxtLink class="back-link mouse-md d-inline-block d-lg-none" to="/contact">Contact<i
