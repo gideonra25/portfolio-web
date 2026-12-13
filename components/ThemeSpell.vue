@@ -54,13 +54,15 @@ const WAND_FOUND_KEY = 'gr-wand-found';
  * Orbs sit on an arc above and to the right of the wand
  */
 const orbPosition = (i) => {
-  const radius = width.value < 992 ? 128 : 176;
+  // the window size is only known in the browser: use the desktop radius until mounted so server and client agree
+  const radius = mounted.value && width.value < 992 ? 128 : 176;
   // from almost straight up to just right of the wand; further left would leave the screen
   const start = -88, end = 2;
   const angle = (start + (end - start) * (i / (themes.length - 1))) * Math.PI / 180;
   return {
-    '--x': `${Math.cos(angle) * radius}px`,
-    '--y': `${Math.sin(angle) * radius}px`,
+    // rounded: Math.sin/cos can differ in the last digit between Node and the browser (hydration mismatch)
+    '--x': `${(Math.cos(angle) * radius).toFixed(2)}px`,
+    '--y': `${(Math.sin(angle) * radius).toFixed(2)}px`,
     '--i': i,
   };
 };

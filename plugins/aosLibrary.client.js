@@ -6,7 +6,8 @@ import "aos/dist/aos.css";
  * hydrated the server-rendered page; starting earlier causes hydration mismatch warnings.
  */
 export default defineNuxtPlugin((nuxtApp) => {
-    nuxtApp.hook('app:mounted', () => {
+    // app:suspense:resolve fires once the page has finished hydrating (app:mounted can come earlier)
+    nuxtApp.hooks.hookOnce('app:suspense:resolve', () => {
         AOS.init({
             offset: -100,
             duration: 800,

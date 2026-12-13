@@ -69,8 +69,6 @@ npm run preview    # preview the production build
 npm run generate   # static export
 ```
 
-> **Windows:** start the dev server from a path with an upper-case drive letter (`C:\portfolio-web`, not `c:\portfolio-web`). With a lower-case drive letter, Nuxt 3.13 fails to resolve some internal modules and every page returns a 500 error. Some editors open folders that way, so `cd C:\...` first if you run into it.
-
 ## Credits
 
 This site started from the open-source portfolio by [Marchant Web](https://marchantweb.com), and has since been reworked with my own content, logo, page-by-page WebGL behaviour, themes and project data. Thanks to its author for sharing it.
